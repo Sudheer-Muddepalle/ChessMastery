@@ -1,7 +1,7 @@
 FROM maven:3.9-eclipse-temurin-17 AS build
 WORKDIR /app
 COPY pom.xml .
-COPY src https://github.com/Sudheer-Muddepalle/ChessPlay/tree/main/src
+COPY src ./src
 RUN mvn -DskipTests clean package
 
 FROM eclipse-temurin:17-jre
